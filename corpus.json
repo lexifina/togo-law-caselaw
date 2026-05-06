@@ -1,0 +1,12 @@
+{
+  "path": "togo/national/caselaw",
+  "name": "Togo: case law",
+  "language": "fr",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "tg/national/caselaw",
+  "coverage": "328 decisions of the courts of Togo (Cour constitutionnelle, Cour suprême, Lomé courts) and of the CCJA and ECOWAS Court in Togolese cases, one file and one commit each, dated the day of decision",
+  "licence": "ODbL-1.0 (contains information from Juricaf, AHJUCAF)",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
