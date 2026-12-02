@@ -1,0 +1,11 @@
+{
+  "path": "togo/national/caselaw",
+  "name": "Case law: Togo: case law (private)",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "tg/national/caselaw",
+  "coverage": "272 decisions, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}

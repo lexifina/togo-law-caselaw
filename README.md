@@ -1,4 +1,4 @@
-# Togo: case law (private)
+# Togo: case law
 
 Court decisions for lexifina/togo-law, one file per decision, one commit per decision dated on the day of the decision.
 
